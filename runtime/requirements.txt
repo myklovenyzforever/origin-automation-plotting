@@ -1,0 +1,3 @@
+originpro==1.1.15
+OriginExt==1.2.5
+Pillow==12.3.0
